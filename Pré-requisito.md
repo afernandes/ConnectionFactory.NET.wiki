@@ -112,7 +112,7 @@ EXEC xp_servicecontrol N'querystate',N'msdtc'
 #### Exemplo C# de uso do MSDTC
 
 ##### **Exemplo sem utilizar a Connection Factory**
-```cs
+```csharp
 using System.Transactions;
 
 using (TransactionScope txSc = new TransactionScope())
@@ -150,7 +150,7 @@ using (TransactionScope txSc = new TransactionScope())
 
 Exemplo de uso da `TransactionScope` dentro da Camada **BO**
 
-```cs
+```csharp
 public Int32 InsertOrUpdate(Vo.User user)
 {
    Logger.Debug("Begin Method");

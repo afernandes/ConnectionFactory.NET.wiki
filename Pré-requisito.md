@@ -99,7 +99,8 @@ Vá na aba segurança e marque as opções
 - [x] **Nenhuma Autenticação Necessária**
 
 	**Clique em Ok e Reinicie o computador**
-	[![](https://suneethasdiary.files.wordpress.com/2011/05/msdtc-settings2.jpg?w=274&h=300)](https://suneethasdiary.files.wordpress.com/2011/05/msdtc-settings2.jpg)
+
+	[![Win10 - Propriedades de DTC Local - Segurança](/afernandes/ConnectionFactory.NET/blob/master/screenshots/Win10%20-%20Propriedades%20de%20DTC%20Local%20-%20Seguran%C3%A7a.png "Clique em Ok e Reinicie o computador")](/afernandes/ConnectionFactory.NET/blob/master/screenshots/Win10%20-%20Propriedades%20de%20DTC%20Local%20-%20Seguran%C3%A7a.png)
 
 #### Checar se MSDTC está ativo no banco de dados
 
